@@ -1,0 +1,61 @@
+brand,model,year,price_inr,ram_gb,storage_gb,storage_type,processor,processor_benchmark_score,display_type,display_size_inch,refresh_rate_hz,battery_wh,real_battery_backup_hrs,user_review_score,youtuber_score,use_case,weight_kg
+MSI,MSI BusinessBook 2024,2024,134886,16,512,NVMe SSD,AMD Ryzen 7,77,IPS,14.0,60,72,10,4.3,9.8,Business,1.28
+HP,HP CreativeBook 2024,2024,220608,16,512,NVMe SSD,Intel i9,98,AMOLED,16.0,60,87,8,3.7,9.4,Creative,1.82
+MSI,MSI StudentBook 2021,2021,38433,8,512,SSD,Intel i5,61,IPS,15.6,60,41,8,2.9,7.6,Student,1.38
+HP,HP CreativeBook 2024,2024,99692,32,1000,NVMe SSD,Intel i9,98,AMOLED,14.0,90,85,8,3.0,6.2,Creative,2.18
+Acer,Acer BusinessBook 2024,2024,143704,32,512,NVMe SSD,Intel i7,79,OLED,16.0,90,77,12,3.5,7.2,Business,1.21
+MSI,MSI GamingBook 2023,2023,92666,16,1000,NVMe SSD,AMD Ryzen 7,86,AMOLED,16.0,120,98,4,3.4,8.7,Gaming,2.11
+Acer,Acer CreativeBook 2023,2023,203252,32,1000,SSD,AMD Ryzen 7,83,OLED,14.0,120,62,5,3.6,6.8,Creative,2.18
+MSI,MSI CreativeBook 2021,2021,152623,16,1000,NVMe SSD,Intel i9,97,OLED,16.0,120,81,8,4.5,6.7,Creative,1.88
+Apple,Apple GamingBook 2022,2022,205117,32,1000,NVMe SSD,AMD Ryzen 7,77,IPS,16.0,120,86,4,3.8,7.9,Gaming,2.17
+Dell,Dell OfficeBook 2023,2023,68021,16,512,SSD,AMD Ryzen 5,55,IPS,14.0,60,68,6,4.3,6.6,Office,1.33
+Dell,Dell StudentBook 2023,2023,30854,16,512,SSD,AMD Ryzen 5,66,TN,16.0,60,40,7,2.7,7.5,Student,1.41
+Dell,Dell BusinessBook 2023,2023,160623,32,1000,NVMe SSD,AMD Ryzen 7,78,OLED,15.6,60,58,11,4.3,9.2,Business,1.42
+Asus,Asus CreativeBook 2024,2024,222874,16,512,NVMe SSD,AMD Ryzen 7,86,AMOLED,16.0,60,84,6,3.8,7.0,Creative,1.67
+Apple,Apple BusinessBook 2024,2024,87400,16,1000,NVMe SSD,Apple M2,80,IPS,16.0,60,65,10,4.7,8.4,Business,1.24
+Lenovo,Lenovo StudentBook 2024,2024,51357,8,256,HDD,AMD Ryzen 5,55,IPS,16.0,60,42,8,4.4,8.6,Student,1.49
+MSI,MSI StudentBook 2023,2023,49830,16,256,SSD,AMD Ryzen 5,62,IPS,13.3,60,45,6,3.8,8.3,Student,1.35
+Dell,Dell CreativeBook 2021,2021,214123,16,1000,SSD,AMD Ryzen 7,87,OLED,15.6,60,65,7,4.9,9.4,Creative,1.78
+MSI,MSI BusinessBook 2021,2021,106641,32,512,NVMe SSD,Intel i7,72,OLED,15.6,60,71,9,2.9,8.1,Business,1.32
+HP,HP StudentBook 2022,2022,42533,16,256,HDD,Intel i5,59,IPS,15.6,60,49,7,3.8,9.2,Student,1.53
+Dell,Dell CreativeBook 2024,2024,214862,16,512,SSD,Intel i9,88,AMOLED,15.6,120,84,6,2.8,8.1,Creative,1.43
+Acer,Acer CreativeBook 2024,2024,163523,32,512,SSD,Intel i9,96,OLED,14.0,90,89,7,4.9,9.3,Creative,1.51
+Dell,Dell BusinessBook 2024,2024,126175,16,1000,NVMe SSD,AMD Ryzen 7,87,IPS,14.0,60,65,8,4.3,6.2,Business,1.32
+HP,HP GamingBook 2024,2024,89435,16,1000,NVMe SSD,Intel i7,84,IPS,15.6,144,89,4,3.4,7.9,Gaming,2.07
+Acer,Acer OfficeBook 2023,2023,80158,16,512,SSD,Intel i7,69,IPS,13.3,60,63,7,4.7,8.5,Office,1.21
+Asus,Asus CreativeBook 2024,2024,191042,32,512,NVMe SSD,Intel i7,65,OLED,13.3,60,71,7,2.7,8.7,Creative,2.06
+Dell,Dell BusinessBook 2022,2022,137458,32,1000,NVMe SSD,AMD Ryzen 7,87,OLED,13.3,90,53,9,4.5,7.1,Business,1.21
+HP,HP StudentBook 2021,2021,47506,16,512,HDD,Intel i5,57,IPS,13.3,60,56,7,3.1,7.5,Student,1.28
+Dell,Dell CreativeBook 2022,2022,169459,32,512,NVMe SSD,Intel i7,71,IPS,14.0,120,78,8,4.1,7.8,Creative,1.41
+Lenovo,Lenovo StudentBook 2024,2024,31167,16,256,HDD,AMD Ryzen 5,64,TN,13.3,60,49,6,3.4,6.5,Student,1.27
+Asus,Asus OfficeBook 2021,2021,84261,16,512,SSD,Intel i5,58,IPS,14.0,60,57,7,5.0,7.5,Office,1.25
+Dell,Dell CreativeBook 2022,2022,109870,16,512,SSD,Intel i7,83,OLED,16.0,90,98,7,3.9,9.0,Creative,1.79
+Acer,Acer StudentBook 2023,2023,44683,8,256,HDD,Intel i5,57,IPS,16.0,60,56,5,3.8,10.0,Student,1.44
+Acer,Acer GamingBook 2024,2024,97640,16,1000,NVMe SSD,Intel i7,67,OLED,16.0,120,74,5,2.6,7.6,Gaming,2.33
+Asus,Asus OfficeBook 2021,2021,80251,16,512,NVMe SSD,Intel i7,81,IPS,13.3,60,49,6,4.9,7.7,Office,1.55
+Acer,Acer StudentBook 2023,2023,53793,16,512,SSD,AMD Ryzen 5,55,TN,15.6,60,40,6,3.5,9.3,Student,1.23
+Dell,Dell StudentBook 2021,2021,30384,16,256,HDD,Intel i5,50,TN,15.6,60,45,8,4.4,9.8,Student,1.23
+HP,HP StudentBook 2023,2023,64816,8,512,HDD,AMD Ryzen 5,56,TN,15.6,60,43,6,4.2,8.1,Student,1.36
+Apple,Apple GamingBook 2023,2023,186884,32,1000,NVMe SSD,Intel i7,79,OLED,15.6,144,76,5,2.8,6.1,Gaming,2.13
+Apple,Apple OfficeBook 2022,2022,63386,16,512,SSD,Apple M2,91,IPS,14.0,60,46,9,4.7,9.8,Office,1.25
+Asus,Asus StudentBook 2022,2022,66932,16,256,SSD,AMD Ryzen 5,65,IPS,15.6,60,41,5,2.8,6.6,Student,1.57
+Apple,Apple CreativeBook 2024,2024,159724,32,1000,NVMe SSD,Apple M2,85,IPS,14.0,120,78,9,2.8,7.8,Creative,2.18
+HP,HP OfficeBook 2022,2022,56282,8,512,NVMe SSD,Intel i5,55,IPS,14.0,60,69,6,4.7,6.3,Office,1.22
+Lenovo,Lenovo CreativeBook 2021,2021,118699,16,512,SSD,Intel i9,95,AMOLED,15.6,90,83,6,4.6,9.0,Creative,1.7
+Asus,Asus OfficeBook 2021,2021,75854,16,512,SSD,AMD Ryzen 5,63,IPS,14.0,60,67,10,3.8,6.9,Office,1.26
+Acer,Acer StudentBook 2024,2024,56734,16,512,HDD,Intel i5,57,IPS,13.3,60,41,7,3.4,8.6,Student,1.52
+HP,HP GamingBook 2023,2023,196148,16,1000,NVMe SSD,Intel i7,80,IPS,15.6,120,65,4,4.6,6.2,Gaming,2.15
+MSI,MSI BusinessBook 2024,2024,121427,32,1000,NVMe SSD,Intel i7,81,OLED,14.0,90,53,13,3.9,8.3,Business,1.49
+Lenovo,Lenovo CreativeBook 2021,2021,217534,16,1000,NVMe SSD,Intel i9,99,IPS,13.3,60,73,9,3.4,7.8,Creative,1.97
+Acer,Acer OfficeBook 2023,2023,74387,16,512,SSD,Intel i7,73,IPS,15.6,60,49,6,3.4,9.7,Office,1.35
+Apple,Apple CreativeBook 2024,2024,174555,32,1000,SSD,Apple M3,92,IPS,13.3,60,60,8,3.0,6.9,Creative,1.7
+Apple,Apple CreativeBook 2022,2022,129711,16,512,NVMe SSD,Apple M2,80,AMOLED,14.0,120,97,5,3.9,9.6,Creative,1.77
+Lenovo,Lenovo GamingBook 2023,2023,104519,32,1000,NVMe SSD,AMD Ryzen 7,81,AMOLED,13.3,120,74,5,2.9,7.2,Gaming,3.04
+Acer,Acer StudentBook 2023,2023,62265,16,512,SSD,AMD Ryzen 5,69,TN,16.0,60,40,6,3.5,9.2,Student,1.73
+Acer,Acer CreativeBook 2021,2021,165683,32,512,NVMe SSD,AMD Ryzen 7,82,IPS,16.0,120,86,9,3.6,7.2,Creative,1.83
+Lenovo,Lenovo OfficeBook 2024,2024,57368,8,512,NVMe SSD,Intel i7,76,IPS,13.3,60,52,9,4.3,6.6,Office,1.35
+Asus,Asus OfficeBook 2023,2023,84327,8,512,SSD,Intel i5,63,IPS,15.6,60,55,6,4.8,9.5,Office,1.7
+MSI,MSI BusinessBook 2023,2023,119224,16,512,NVMe SSD,Intel i7,84,IPS,15.6,90,58,10,3.4,9.0,Business,1.1
+Dell,Dell GamingBook 2024,2024,147526,16,1000,NVMe SSD,AMD Ryzen 7,86,AMOLED,13.3,144,83,3,2.9,9.8,Gaming,2.25
+Dell,Dell CreativeBook 2024,2024,91759,16,512,NVMe SSD,Intel i7,83,IPS,15.6,60,82,7,2.7,9.1,Creative,1.45
+MSI,MSI OfficeBook 2022,2022,51485,16,512,SSD,Intel i7,71,IPS,16.0,60,48,6,4.5,9.9,Office,1.54
